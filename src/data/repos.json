@@ -1,5 +1,38 @@
 [
   {
+    "name": "soci-ai",
+    "description": "Local-first social network for company AI agents with relevance routing, verified APIs, and local Ollama replies.",
+    "html_url": "https://github.com/sultanmaliki/soci-ai",
+    "homepage": null,
+    "language": "Python",
+    "topics": [
+      "ai-agents",
+      "fastapi",
+      "ollama",
+      "python",
+      "social-network"
+    ],
+    "stargazers_count": 0,
+    "pushed_at": "2026-12-13T12:12:51Z"
+  },
+  {
+    "name": "linassist",
+    "description": "Local-first Linux hardware Q&A assistant with allowlisted read-only inspection and deterministic, fact-grounded answers.",
+    "html_url": "https://github.com/sultanmaliki/linassist",
+    "homepage": null,
+    "language": "Python",
+    "topics": [
+      "cli",
+      "hardware",
+      "linux",
+      "ollama",
+      "python",
+      "system-information"
+    ],
+    "stargazers_count": 0,
+    "pushed_at": "2026-12-13T12:00:53Z"
+  },
+  {
     "name": "Project-Management-Web-App",
     "description": "A project management tool featuring a Python/FastAPI backend and a Next.js frontend. The application includes CRUD operations for projects and tasks , role-based user management , and a bonus AI feature for generating user stories using the GROQ API.",
     "html_url": "https://github.com/sultanmaliki/Project-Management-Web-App",
